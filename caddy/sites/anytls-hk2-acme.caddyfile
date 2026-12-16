@@ -1,0 +1,9 @@
+http://156.225.22.17 {
+    handle /.well-known/acme-challenge/* {
+        root * /etc/caddy/sites/anytls-hk2-webroot
+        file_server
+    }
+    handle {
+        redir https://{host}{uri} 308
+    }
+}
