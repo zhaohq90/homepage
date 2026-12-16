@@ -4,7 +4,9 @@ telegram.akali.xyz {
         admin $2a$14$bUpwShwXQCz02Iw2RB78vO/yvuKtZLmmO.8EMzXSgqxDePTrI9nXm
     }
 
-    reverse_proxy host.docker.internal:5001
+    reverse_proxy host.docker.internal:5001 {
+        header_up X-Message-Browser-Token 71bd1783ea5b7cab254002b012292f84a76597149cf2904d3724a8bfa2f9dce4
+    }
 
     # 日志
     log {
